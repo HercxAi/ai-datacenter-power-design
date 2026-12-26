@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hercx 100 MW Digital Twin — Power by SI</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230b1220'/><path d='M3 9h10M8 3v10' stroke='%23f0a202' stroke-width='2'/></svg>" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">Hercx Super Intelligence · Digital Twin</p>
+      <h1>100 MW AI Data Center Power Chain</h1>
+      <p class="sub">Jeffery Scott Olfert · 230 kV → 34.5 kV → 415 V → 48 V DC + liquid cooling</p>
+    </div>
+    <div class="clock">
+      <span id="scenario-label">Normal 100 MW</span>
+      <span id="tick">t = 0 s</span>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="Scenario controls">
+    <button data-scenario="normal" class="active">Normal 100 MW</button>
+    <button data-scenario="spike">AI Training Spike (+18 MW ramp)</button>
+    <button data-scenario="utility">Utility Feed A Loss (N-1 Failover)</button>
+    <button data-scenario="t1">Transformer T1 Fault</button>
+    <button data-scenario="cdu">CDU Pump Trip</button>
+  </section>
+
+  <main>
+    <section class="flow panel" aria-label="Animated power flow">
+      <h2>Live power flow</h2>
+      <svg id="flow" viewBox="0 0 1100 280" role="img" aria-label="Power flow from 230 kV to 48 V DC">
+        <defs>
+          <linearGradient id="g230" x1="0" x2="1"><stop offset="0" stop-color="#e85d4c"/><stop offset="1" stop-color="#f0a202"/></linearGradient>
+        </defs>
+        <g class="nodes">
+          <rect x="20" y="90" width="140" height="70" rx="8"/>
+          <rect x="220" y="90" width="150" height="70" rx="8"/>
+          <rect x="430" y="90" width="160" height="70" rx="8"/>
+          <rect x="650" y="40" width="160" height="70" rx="8"/>
+          <rect x="650" y="150" width="160" height="70" rx="8"/>
+          <rect x="870" y="40" width="200" height="70" rx="8"/>
+          <rect x="870" y="150" width="200" height="70" rx="8"/>
+        </g>
+        <g class="labels">
+          <text x="40" y="120">230 kV Utility</text>
+          <text x="40" y="140" id="lbl-util">A+B online</text>
+          <text x="240" y="120">T1 / T2</text>
+          <text x="240" y="140">2×125 MVA N+1</text>
+          <text x="450" y="120">34.5 kV MV</text>
+          <text x="450" y="140">4-to-make-3</text>
+          <text x="670" y="70">415 V UPS / STS</text>
+          <text x="670" y="90" id="lbl-ups">2N online</text>
+          <text x="670" y="180">480 V Mechanical</text>
+          <text x="670" y="200" id="lbl-mech">CDU / chillers</text>
+          <text x="890" y="70">48 V DC GPU racks</text>
+          <text x="890" y="90" id="lbl-it">100.0 MW IT</text>
+          <text x="890" y="180">Liquid cooling</text>
+          <text x="890" y="200" id="lbl-cool">14.5 MW</text>
+        </g>
+        <path class="wire w230" d="M160 125 H220"/>
+        <path class="wire w345" d="M370 125 H430"/>
+        <path class="wire w415" d="M590 125 C620 125 620 75 650 75"/>
+        <path class="wire w480" d="M590 125 C620 125 620 185 650 185"/>
+        <path class="wire w48" d="M810 75 H870"/>
+        <path class="wire wcool" d="M810 185 H870"/>
+        <circle class="pulse p230" r="5"><animateMotion dur="1.6s" repeatCount="indefinite" path="M160 125 H220"/></circle>
+        <circle class="pulse p345" r="5"><animateMotion dur="1.6s" repeatCount="indefinite" path="M370 125 H430"/></circle>
+        <circle class="pulse p415" r="5"><animateMotion dur="1.8s" repeatCount="indefinite" path="M590 125 C620 125 620 75 650 75"/></circle>
+        <circle class="pulse p480" r="5"><animateMotion dur="1.8s" repeatCount="indefinite" path="M590 125 C620 125 620 185 650 185"/></circle>
+        <circle class="pulse p48" r="5"><animateMotion dur="1.4s" repeatCount="indefinite" path="M810 75 H870"/></circle>
+        <circle class="pulse pcool" r="5"><animateMotion dur="2.0s" repeatCount="indefinite" path="M810 185 H870"/></circle>
+      </svg>
+    </section>
+
+    <section class="cards" id="status-cards"></section>
+
+    <section class="grid-2">
+      <article class="panel">
+        <h2>PUE and cooling breakdown</h2>
+        <div class="metrics">
+          <div><span>IT load</span><strong id="m-it">100.0 MW</strong></div>
+          <div><span>Mechanical</span><strong id="m-mech">14.5 MW</strong></div>
+          <div><span>Facility</span><strong id="m-fac">117.0 MW</strong></div>
+          <div><span>PUE</span><strong id="m-pue">1.170</strong></div>
+        </div>
+        <ul class="cool-list">
+          <li>CDU pumps <b id="c-cdu">4.2 MW</b></li>
+          <li>Chillers <b id="c-ch">6.8 MW</b></li>
+          <li>Dry coolers <b id="c-dc">3.5 MW</b></li>
+          <li>House / controls (facility, not cooling) <b id="c-house">2.5 MW</b></li>
+          <li>Utility A / B <b id="c-util">58.5 / 58.5 MW</b></li>
+          <li>BESS / gensets <b id="c-src">0.0 / 0.0 MW</b></li>
+        </ul>
+      </article>
+      <article class="panel">
+        <h2>AI predictive maintenance</h2>
+        <ul id="alerts" class="alerts"></ul>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Bus voltage and loading</h2>
+      <table>
+        <thead>
+          <tr><th>Bus</th><th>kV</th><th>V (pu)</th><th>V (%)</th><th>Loading %</th></tr>
+        </thead>
+        <tbody id="bus-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    Reference simulation for portfolio use. Open with <code>?live=1</code> to ingest <code>telemetry/live.json</code> from <code>dotnet run --project src/Hercx.PowerSim.Host</code>.
+  </footer>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

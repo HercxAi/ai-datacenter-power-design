@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Hercx.PowerSim</RootNamespace>
+    <AssemblyName>Hercx.PowerSim</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Description>SCADA/EPMS simulation library for the Hercx 100 MW AI data center power design.</Description>
+  </PropertyGroup>
+
+</Project>

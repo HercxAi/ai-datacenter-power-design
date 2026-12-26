@@ -1,0 +1,30 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+project.lock.json
+artifacts/
+TestResults/
+*.nupkg
+*.snupkg
+
+## Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+## OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+## Local telemetry dumps
+dashboard/telemetry/live.json
