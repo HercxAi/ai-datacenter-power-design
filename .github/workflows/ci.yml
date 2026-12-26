@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run power system studies
+        run: python3 studies/run_study.py
+      - name: Test SCADA / EPMS simulator
+        run: dotnet test Hercx.PowerSim.sln --nologo
+      - name: Confirm dashboard and diagrams exist
+        run: |
+          test -f dashboard/index.html
+          test -f diagrams/single-line-diagram.svg
+          test -f diagrams/single-line-diagram.md
+          test -f book/OUTLINE.md
+          test -f book/chapters/01-from-code-to-kilovolts.md

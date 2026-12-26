@@ -1,0 +1,106 @@
+{
+  "systemBaseMva": 100.0,
+  "cables": [
+    {
+      "id": "UG-UTIL-A",
+      "fromBus": "BUS-UTIL-A",
+      "toBus": "BUS-T1-HV",
+      "voltageKv": 230.0,
+      "lengthKm": 0.45,
+      "rOhmPerKm": 0.036,
+      "xOhmPerKm": 0.145,
+      "ampacityA": 1200,
+      "type": "230 kV XLPE single-core trefoil"
+    },
+    {
+      "id": "UG-UTIL-B",
+      "fromBus": "BUS-UTIL-B",
+      "toBus": "BUS-T2-HV",
+      "voltageKv": 230.0,
+      "lengthKm": 0.52,
+      "rOhmPerKm": 0.036,
+      "xOhmPerKm": 0.145,
+      "ampacityA": 1200,
+      "type": "230 kV XLPE single-core trefoil"
+    },
+    {
+      "id": "MV-TIE-12",
+      "fromBus": "BUS-MV-1",
+      "toBus": "BUS-MV-2",
+      "voltageKv": 34.5,
+      "lengthKm": 0.08,
+      "rOhmPerKm": 0.078,
+      "xOhmPerKm": 0.118,
+      "ampacityA": 2500,
+      "type": "34.5 kV MV bus duct / cable tie"
+    },
+    {
+      "id": "MV-TIE-23",
+      "fromBus": "BUS-MV-2",
+      "toBus": "BUS-MV-3",
+      "voltageKv": 34.5,
+      "lengthKm": 0.08,
+      "rOhmPerKm": 0.078,
+      "xOhmPerKm": 0.118,
+      "ampacityA": 2500,
+      "type": "34.5 kV MV bus duct / cable tie"
+    },
+    {
+      "id": "MV-TIE-34",
+      "fromBus": "BUS-MV-3",
+      "toBus": "BUS-MV-4",
+      "voltageKv": 34.5,
+      "lengthKm": 0.08,
+      "rOhmPerKm": 0.078,
+      "xOhmPerKm": 0.118,
+      "ampacityA": 2500,
+      "type": "34.5 kV MV bus duct / cable tie"
+    },
+    {
+      "id": "MV-TIE-41",
+      "fromBus": "BUS-MV-4",
+      "toBus": "BUS-MV-1",
+      "voltageKv": 34.5,
+      "lengthKm": 0.10,
+      "rOhmPerKm": 0.078,
+      "xOhmPerKm": 0.118,
+      "ampacityA": 2500,
+      "type": "34.5 kV MV bus duct / cable tie"
+    },
+    {
+      "id": "MV-FDR-IT",
+      "fromBus": "BUS-MV-1",
+      "toBus": "BUS-MV-1",
+      "voltageKv": 34.5,
+      "lengthKm": 0.18,
+      "rOhmPerKm": 0.099,
+      "xOhmPerKm": 0.122,
+      "ampacityA": 600,
+      "type": "34.5 kV feeder to IT unit substations",
+      "note": "Representative feeder; IT transformers hang on MV buses."
+    },
+    {
+      "id": "LV-BUSWAY-IT",
+      "fromBus": "BUS-UPS-A",
+      "toBus": "BUS-PDU",
+      "voltageKv": 0.415,
+      "lengthKm": 0.045,
+      "rOhmPerKm": 0.028,
+      "xOhmPerKm": 0.012,
+      "ampacityA": 4000,
+      "quantity": 40,
+      "type": "415 V sandwich overhead busway, one run per IT unit substation"
+    },
+    {
+      "id": "LV-MECH-FDR",
+      "fromBus": "BUS-LV-MECH",
+      "toBus": "BUS-LV-MECH",
+      "voltageKv": 0.480,
+      "lengthKm": 0.060,
+      "rOhmPerKm": 0.036,
+      "xOhmPerKm": 0.014,
+      "ampacityA": 3200,
+      "type": "480 V mechanical feeder"
+    }
+  ]
+}

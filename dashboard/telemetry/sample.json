@@ -1,0 +1,22 @@
+{
+  "scenario": "Normal",
+  "itLoadMw": 100.0,
+  "mechanicalLoadMw": 14.5,
+  "facilityLoadMw": 117.0,
+  "pue": 1.17,
+  "utilityAMw": 58.5,
+  "utilityBMw": 58.5,
+  "bessMw": 0.0,
+  "generatorMw": 0.0,
+  "redundancyStatus": "N+1 transformers, 4-to-make-3 MV, 2N UPS, dual 230 kV utility — all healthy.",
+  "buses": [
+    { "id": "BUS-UTIL-A", "nominalKv": 230, "voltagePu": 1.02, "voltagePct": 102.0, "loadingPct": 48 },
+    { "id": "BUS-UTIL-B", "nominalKv": 230, "voltagePu": 1.018, "voltagePct": 101.8, "loadingPct": 48 },
+    { "id": "BUS-MV-1", "nominalKv": 34.5, "voltagePu": 0.996, "voltagePct": 99.6, "loadingPct": 47 },
+    { "id": "BUS-LV-IT", "nominalKv": 0.415, "voltagePu": 0.988, "voltagePct": 98.8, "loadingPct": 78 },
+    { "id": "BUS-48VDC", "nominalKv": 0.048, "voltagePu": 0.992, "voltagePct": 99.2, "loadingPct": 80 }
+  ],
+  "alerts": [
+    "Warning: UPS-B DC-link capacitor health 82% is trending toward replacement."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "designItMw": 100.0,
+  "targetPue": 1.17,
+  "loads": [
+    {
+      "id": "IT-HALL-1",
+      "bus": "BUS-LV-IT",
+      "pMw": 25.0,
+      "pf": 0.97,
+      "kind": "gpu-it",
+      "notes": "208 x 120 kW GPU racks with 48 V DC power shelves"
+    },
+    {
+      "id": "IT-HALL-2",
+      "bus": "BUS-LV-IT",
+      "pMw": 25.0,
+      "pf": 0.97,
+      "kind": "gpu-it"
+    },
+    {
+      "id": "IT-HALL-3",
+      "bus": "BUS-LV-IT",
+      "pMw": 25.0,
+      "pf": 0.97,
+      "kind": "gpu-it"
+    },
+    {
+      "id": "IT-HALL-4",
+      "bus": "BUS-LV-IT",
+      "pMw": 25.0,
+      "pf": 0.97,
+      "kind": "gpu-it"
+    },
+    {
+      "id": "MECH-CDU",
+      "bus": "BUS-LV-MECH",
+      "pMw": 4.2,
+      "pf": 0.90,
+      "kind": "liquid-cooling",
+      "notes": "CDU pumps, N+1"
+    },
+    {
+      "id": "MECH-CHILLER",
+      "bus": "BUS-LV-MECH",
+      "pMw": 6.8,
+      "pf": 0.88,
+      "kind": "liquid-cooling",
+      "notes": "Chillers / heat rejection"
+    },
+    {
+      "id": "MECH-DRYCOOL",
+      "bus": "BUS-LV-MECH",
+      "pMw": 3.5,
+      "pf": 0.89,
+      "kind": "liquid-cooling",
+      "notes": "Dry coolers and fans"
+    },
+    {
+      "id": "HOUSE",
+      "bus": "BUS-LV-MECH",
+      "pMw": 2.5,
+      "pf": 0.92,
+      "kind": "house",
+      "notes": "Lighting, controls, fire, security, office"
+    },
+    {
+      "id": "GPU-48V-EQ",
+      "bus": "BUS-48VDC",
+      "pMw": 100.0,
+      "pf": 1.0,
+      "kind": "dc-it",
+      "notes": "Equivalent DC IT load after rack rectifiers; counted in IT halls for AC load flow"
+    }
+  ]
+}

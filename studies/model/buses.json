@@ -1,0 +1,150 @@
+{
+  "project": "Hercx 100 MW AI-Era Data Center",
+  "engineer": "Jeffery Scott Olfert",
+  "systemBaseMva": 100.0,
+  "frequencyHz": 60.0,
+  "notes": "Per-unit values on 100 MVA system base unless noted. Slack buses represent dual 230 kV utility interconnects.",
+  "buses": [
+    {
+      "id": "BUS-UTIL-A",
+      "name": "Utility Interconnect A",
+      "nominalKv": 230.0,
+      "type": "slack",
+      "vPu": 1.020,
+      "angleDeg": 0.0,
+      "faultMva3ph": 10000.0,
+      "xr": 15.0,
+      "aicKa": 40.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-UTIL-B",
+      "name": "Utility Interconnect B",
+      "nominalKv": 230.0,
+      "type": "slack",
+      "vPu": 1.018,
+      "angleDeg": -1.2,
+      "faultMva3ph": 9500.0,
+      "xr": 14.5,
+      "aicKa": 40.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-T1-HV",
+      "name": "T1 High-Side",
+      "nominalKv": 230.0,
+      "type": "pq",
+      "vPu": 1.015,
+      "aicKa": 40.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-T2-HV",
+      "name": "T2 High-Side",
+      "nominalKv": 230.0,
+      "type": "pq",
+      "vPu": 1.014,
+      "aicKa": 40.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-MV-1",
+      "name": "34.5 kV Distributed Bus 1",
+      "nominalKv": 34.5,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 40.0,
+      "grounding": "low-resistance"
+    },
+    {
+      "id": "BUS-MV-2",
+      "name": "34.5 kV Distributed Bus 2",
+      "nominalKv": 34.5,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 40.0,
+      "grounding": "low-resistance"
+    },
+    {
+      "id": "BUS-MV-3",
+      "name": "34.5 kV Distributed Bus 3",
+      "nominalKv": 34.5,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 40.0,
+      "grounding": "low-resistance"
+    },
+    {
+      "id": "BUS-MV-4",
+      "name": "34.5 kV Distributed Bus 4",
+      "nominalKv": 34.5,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 40.0,
+      "grounding": "low-resistance"
+    },
+    {
+      "id": "BUS-GEN",
+      "name": "13.8 kV Generator Paralleling Bus",
+      "nominalKv": 13.8,
+      "type": "pv",
+      "vPu": 1.000,
+      "aicKa": 50.0,
+      "grounding": "low-resistance"
+    },
+    {
+      "id": "BUS-BESS",
+      "name": "BESS MV Collector",
+      "nominalKv": 34.5,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 40.0,
+      "grounding": "low-resistance"
+    },
+    {
+      "id": "BUS-LV-IT",
+      "name": "415 V IT UPS Input Bus",
+      "nominalKv": 0.415,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 100.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-LV-MECH",
+      "name": "480 V Mechanical Bus",
+      "nominalKv": 0.480,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 65.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-UPS-A",
+      "name": "UPS-A Output / STS Preferred",
+      "nominalKv": 0.415,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 100.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-PDU",
+      "name": "White-Space PDU / 415 V Busway",
+      "nominalKv": 0.415,
+      "type": "pq",
+      "vPu": 1.000,
+      "aicKa": 100.0,
+      "grounding": "solid"
+    },
+    {
+      "id": "BUS-48VDC",
+      "name": "GPU Rack 48 V DC Shelf Bus",
+      "nominalKv": 0.048,
+      "type": "dc",
+      "vPu": 1.000,
+      "aicKa": 50.0,
+      "grounding": "high-resistance"
+    }
+  ]
+}

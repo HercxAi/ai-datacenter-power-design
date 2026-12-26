@@ -1,0 +1,59 @@
+{
+  "systemBaseMva": 100.0,
+  "generators": [
+    {
+      "id": "UTIL-A",
+      "name": "Utility Source A equivalent",
+      "bus": "BUS-UTIL-A",
+      "ratedMva": 150.0,
+      "kv": 230.0,
+      "xdppPu": 0.12,
+      "x2Pu": 0.12,
+      "x0Pu": 0.08,
+      "xr": 15.0,
+      "type": "utility"
+    },
+    {
+      "id": "UTIL-B",
+      "name": "Utility Source B equivalent",
+      "bus": "BUS-UTIL-B",
+      "ratedMva": 150.0,
+      "kv": 230.0,
+      "xdppPu": 0.12,
+      "x2Pu": 0.12,
+      "x0Pu": 0.08,
+      "xr": 14.5,
+      "type": "utility"
+    },
+    {
+      "id": "GEN-FARM",
+      "name": "36 x 3.25 MW standby generators (aggregated)",
+      "bus": "BUS-GEN",
+      "ratedMw": 117.0,
+      "ratedMva": 146.25,
+      "unitCount": 36,
+      "unitMw": 3.25,
+      "kv": 13.8,
+      "pf": 0.80,
+      "xdppPu": 0.16,
+      "x2Pu": 0.18,
+      "x0Pu": 0.08,
+      "xr": 20.0,
+      "type": "standby-diesel-gas",
+      "tier": "Tier-4F"
+    },
+    {
+      "id": "BESS-PCS",
+      "name": "20 MW / 40 MWh BESS",
+      "bus": "BUS-BESS",
+      "ratedMw": 20.0,
+      "ratedMwh": 40.0,
+      "ratedMva": 22.0,
+      "kv": 0.690,
+      "xdppPu": 0.25,
+      "xr": 8.0,
+      "type": "bess-inverter",
+      "duty": "AI training load-step smoothing"
+    }
+  ]
+}
