@@ -25,4 +25,17 @@ jobs:
           test -f diagrams/single-line-diagram.svg
           test -f diagrams/single-line-diagram.md
           test -f book/OUTLINE.md
+          test -f book/README.md
           test -f book/chapters/01-from-code-to-kilovolts.md
+          test -f book/chapters/02-utility-interconnection.md
+          test -f book/chapters/03-the-substation.md
+          test -f book/chapters/04-mv-distribution-and-redundancy.md
+          test -f book/chapters/05-generators-and-bess.md
+          test -f book/chapters/06-ups-sts-and-transformers.md
+          test -f book/chapters/07-pdus-rpps-and-busway.md
+          test -f book/chapters/08-48v-dc-gpu-racks.md
+          test -f book/chapters/09-liquid-cooling-electrical-loads.md
+          test -f book/chapters/10-load-flow-and-short-circuit-studies.md
+          test -f book/chapters/11-csharp-scada-epms-modbus-iec61850.md
+          test -f book/chapters/12-digital-twins-ai-forecasting-commissioning.md
+          test -f docs/si-oneline-analyzer-spec.md

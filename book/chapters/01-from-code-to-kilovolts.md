@@ -52,4 +52,4 @@ Watch the failover order the simulator encodes: ATS to the surviving utility, UP
 
 It is not a substitute for a PE-stamped design, a utility study, or an NFPA 70E arc-flash label. It is the on-ramp: enough electrical truth for a software engineer to stop treating the data center as “someone else’s facilities problem,” and enough software discipline for the power design to keep improving after the first one-line is drawn.
 
-The next chapter starts where every real project starts: the utility interconnect, and the fault current the grid is willing to deliver.
+The next chapter starts where every real project starts: the utility interconnect, and the fault current the grid is willing to deliver. Continue with [Chapter 2 — Utility Interconnection](02-utility-interconnection.md).
