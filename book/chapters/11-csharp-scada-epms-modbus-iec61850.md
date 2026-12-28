@@ -1,6 +1,6 @@
 # Chapter 11 — C# SCADA / EPMS with Modbus TCP and IEC 61850
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

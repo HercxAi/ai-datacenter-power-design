@@ -1,6 +1,6 @@
 # Chapter 1 — From Code to Kilovolts
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

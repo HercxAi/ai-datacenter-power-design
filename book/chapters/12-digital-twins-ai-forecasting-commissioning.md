@@ -1,6 +1,6 @@
 # Chapter 12 — Digital Twins, AI Forecasting, and L1–L5 Commissioning
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

@@ -7,7 +7,7 @@ This repository is a concrete, runnable design for a **100 MW AI training data c
 
 > **Core thesis.** The physics of power has not changed. The breakthrough is applying Superintelligence to make the electrical design better, combined with 20 years of iterative agile engineering that traditional power engineering workflows lack.
 
-**Companion playbook:** [**Power by SI** — *A Playbook for Designing AI Data Centers with Superintelligence*](book/README.md) · [outline](book/OUTLINE.md)
+**Companion playbook:** [**Super Intelligence Power** — *A Playbook for Designing AI Data Centers with Superintelligence*](book/README.md) · [outline](book/OUTLINE.md)
 
 ## Honest engineering note
 

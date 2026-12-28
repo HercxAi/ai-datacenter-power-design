@@ -1,6 +1,6 @@
 # Chapter 9 — Liquid-Cooling Electrical Loads
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

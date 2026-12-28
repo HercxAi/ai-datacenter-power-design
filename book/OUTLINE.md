@@ -1,4 +1,4 @@
-# Power by SI
+# Super Intelligence Power
 
 **Subtitle:** A Playbook for Designing AI Data Centers with Superintelligence
 

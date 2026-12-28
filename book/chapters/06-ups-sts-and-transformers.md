@@ -1,6 +1,6 @@
 # Chapter 6 — UPS, STS, and Transformers
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert
