@@ -1,6 +1,6 @@
 # Chapter 7 — PDUs, RPPs, and Busway
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

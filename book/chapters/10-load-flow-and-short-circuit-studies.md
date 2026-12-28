@@ -1,6 +1,6 @@
 # Chapter 10 — Load Flow and Short-Circuit Studies
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

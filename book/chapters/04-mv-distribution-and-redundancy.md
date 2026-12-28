@@ -1,6 +1,6 @@
 # Chapter 4 — MV Distribution and Redundancy
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert

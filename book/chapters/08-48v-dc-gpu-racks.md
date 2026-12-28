@@ -1,6 +1,6 @@
 # Chapter 8 — 48 V DC GPU Racks
 
-**Power by SI**  
+**Super Intelligence Power**  
 *A Playbook for Designing AI Data Centers with Superintelligence*
 
 Jeffery Scott Olfert
